@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Money
+  m_EditorClassIdentifier: 
+  m_GroupName: Money
+  m_GUID: 4332f961bba0fe6459311b7086d7bd5c
+  m_SerializeEntries:
+  - m_GUID: 64b16faaa397b0f4c80d6c51c916a7aa
+    m_Address: Money10k
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bde2aae42c65bc146ad02176f345a0f6
+    m_Address: Money50k
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f71e2f3c733f77742958c2f767ee87b2
+    m_Address: Money1k
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fbabed0506b8ed444817459980a6cfda
+    m_Address: Money5k
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 0973233bd49d58546a7c90384b518297, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 13b96413bd7ce2d4cadf6aa7bb3b7baf, type: 2}
+    - {fileID: 11400000, guid: 40893ca8c15538e44ac073dca9486272, type: 2}
