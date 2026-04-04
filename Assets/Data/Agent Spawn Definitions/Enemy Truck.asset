@@ -13,4 +13,9 @@ MonoBehaviour:
   m_Name: Enemy Truck
   m_EditorClassIdentifier: 
   AgentType: 2
+  Graphics: {fileID: 6486457983965839054, guid: 3e202d07b780ac3478ae4c66203729c8, type: 3}
   GraphicsType: 4
+  AgentNonPlayableSettings:
+    idleState: 0
+    attackState: 0
+    reactionTimeMs: 300

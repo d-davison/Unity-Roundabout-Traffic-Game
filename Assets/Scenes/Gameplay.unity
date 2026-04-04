@@ -703,6 +703,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 984d5c304717b33409577f711b33ed7e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  prefabs:
+  - {fileID: 650017896758002284, guid: f71e2f3c733f77742958c2f767ee87b2, type: 3}
+  - {fileID: 2104791822999539504, guid: fbabed0506b8ed444817459980a6cfda, type: 3}
+  - {fileID: 6783133581727096318, guid: 64b16faaa397b0f4c80d6c51c916a7aa, type: 3}
+  - {fileID: 1971407284682125911, guid: bde2aae42c65bc146ad02176f345a0f6, type: 3}
   spawnPhases:
   - gameState: 0
     minTimeBetweenSpawns: 1.41
@@ -845,6 +850,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 281f5e9af5765f749b9bb256999b6d07, type: 2}
   enemySpawnDefinition: {fileID: 11400000, guid: 367c80fb32e146c418f84ac17acbaca6, type: 2}
   enemyAgentSpawnController: {fileID: 898765544}
+  agentPrefabs: []
 --- !u!4 &898765543
 Transform:
   m_ObjectHideFlags: 0
@@ -1108,7 +1114,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1865036292}
-  - component: {fileID: 1865036291}
   m_Layer: 0
   m_Name: AddressablesManager
   m_TagString: Untagged
@@ -1116,18 +1121,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1865036291
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1865036290}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 986794331c4cfeb4c8e8f9c8458c295d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!4 &1865036292
 Transform:
   m_ObjectHideFlags: 0

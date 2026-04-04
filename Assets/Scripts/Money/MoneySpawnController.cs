@@ -8,6 +8,7 @@ namespace Money
 {
     public class MoneySpawnController : MonoBehaviour
     {
+        [SerializeField] private List<MoneyPickup> prefabs = new List<MoneyPickup>();
         [SerializeField] private MoneySpawnPhase[] spawnPhases;
         private Dictionary<MoneyPickupType, ObjectPool<MoneyPickup>> _moneyPickupPools = new Dictionary<MoneyPickupType, ObjectPool<MoneyPickup>>();
         private List<MoneyPickup> _activePickups = new List<MoneyPickup>();
@@ -122,9 +123,9 @@ namespace Money
 
         private void Initialise()
         {
-            foreach (MoneyPickupType moneyPickupType in Enum.GetValues(typeof(MoneyPickupType)))
+            foreach (var prefab in prefabs)
             {
-                AddressablesManager.Instance.LoadAsset<GameObject>(moneyPickupType.ToString(), OnMoneyPickupLoaded);
+                OnMoneyPickupLoaded(prefab.gameObject, true);
             }
         }
 
@@ -172,6 +173,11 @@ namespace Money
 
         private MoneyPickup CreatePickup(MoneyPickup prefab)
         {
+            if (prefab == null)
+            {
+                Debug.LogError("Failed to create pickup");
+                return null;
+            }
             return Instantiate(prefab, transform);
         }
         

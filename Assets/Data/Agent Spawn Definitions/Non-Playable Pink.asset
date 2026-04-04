@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Non-Playable Pink
   m_EditorClassIdentifier: 
   AgentType: 1
+  Graphics: {fileID: 6643891723537731327, guid: 9941180e66edc9148bc058f0d96ce078, type: 3}
   GraphicsType: 3
   AgentNonPlayableSettings:
     idleState: 2

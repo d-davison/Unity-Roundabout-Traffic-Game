@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Non-Playable Yellow
   m_EditorClassIdentifier: 
   AgentType: 1
+  Graphics: {fileID: 6643891723537731327, guid: 470b92a4ff4264241b1cfdaebaec132a, type: 3}
   GraphicsType: 2
   AgentNonPlayableSettings:
     idleState: 0

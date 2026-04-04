@@ -88,11 +88,11 @@ namespace Agents
             ReEnableDriving();
         }
 
-        public void ConfigureAgent(int id, AgentGraphicsType graphicsType)
+        public void ConfigureAgent(int id, GameObject graphics, AgentGraphicsType graphicsType)
         {
             _id = id;
             _color = AgentColors.GetColor(graphicsType);
-            AddressablesManager.Instance.LoadAsset<GameObject>(graphicsType.ToString(), OnGraphicsLoaded);
+            OnGraphicsLoaded(graphics, true);
         }
 
         public virtual void SpawnAgent(Vector3 position)

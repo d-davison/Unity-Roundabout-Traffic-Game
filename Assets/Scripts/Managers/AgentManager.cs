@@ -19,6 +19,9 @@ namespace Managers
         [SerializeField] private List<AgentSpawnDefinition> nonPlayableDefinitions = new List<AgentSpawnDefinition>();
         [SerializeField] private AgentSpawnDefinition enemySpawnDefinition;
         [SerializeField] private EnemyAgentSpawnController enemyAgentSpawnController;
+        
+        [Header("Agents")]
+        [SerializeField] private List<AgentBase> agentPrefabs;
 
         private List<AgentBase> _cars;
         public List<AgentBase> Cars => _cars;
@@ -192,7 +195,7 @@ namespace Managers
         {
             AgentBase prefab = GetAgentPrefabByType(enemySpawnDefinition.AgentType);
             AgentBase enemy = Instantiate(prefab, transform);
-            enemy.ConfigureAgent(0, enemySpawnDefinition.GraphicsType);
+            enemy.ConfigureAgent(0, enemySpawnDefinition.Graphics, enemySpawnDefinition.GraphicsType);
             return enemy;
         }
         
@@ -215,7 +218,7 @@ namespace Managers
         {
             var car = Instantiate(GetAgentPrefabByType(definition.AgentType), transform);
             car.SpawnAgent(targetTransform.position);
-            car.ConfigureAgent(id, definition.GraphicsType);
+            car.ConfigureAgent(id, definition.Graphics,  definition.GraphicsType);
             return car;
         }
 

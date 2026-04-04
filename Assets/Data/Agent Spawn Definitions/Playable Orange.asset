@@ -13,4 +13,9 @@ MonoBehaviour:
   m_Name: Playable Orange
   m_EditorClassIdentifier: 
   AgentType: 0
+  Graphics: {fileID: 6643891723537731327, guid: b9ea693c5c6e0104b92c428607d52a4f, type: 3}
   GraphicsType: 0
+  AgentNonPlayableSettings:
+    idleState: 0
+    attackState: 0
+    reactionTimeMs: 300

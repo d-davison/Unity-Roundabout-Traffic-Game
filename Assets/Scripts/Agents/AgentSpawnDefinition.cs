@@ -6,6 +6,7 @@ namespace Agents
     public class AgentSpawnDefinition : ScriptableObject
     {
         public AgentType AgentType;
+        public GameObject Graphics;
         public AgentGraphicsType GraphicsType;
         public AgentNonPlayableSettings AgentNonPlayableSettings;
     }
