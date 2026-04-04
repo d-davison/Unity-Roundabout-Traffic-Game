@@ -5,9 +5,7 @@ A tiny Unity WebGL mini‑game where you play as a car and collect money.
 Play now:
 https://d-davison.github.io/Unity-Roundabout-Traffic-Game/Game/
 
-<img src="media/cover.gif" alt="Roundabout Traffic gameplay" width="720">
-
-![Roundabout Traffic gameplay](media/cover.gif)
+![Roundabout Traffic gameplay](https://github.com/d-davison/Unity-Roundabout-Traffic-Game/blob/main/Media/cover.gif)
 
 ## How to Play
 - Use your mouse to hover over the area within the circle, and your car (circled
